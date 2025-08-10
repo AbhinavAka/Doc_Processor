@@ -12,7 +12,7 @@ A document processing and analysis system for value-based contracts (VBCs) that 
 
 ## Tech Stack
 
-- **Backend**: Python, FastAPI, LangChain, ChromaDB, PostgreSQL
+- **Backend**: Python, FastAPI, LangChain, PostgreSQL (with vector storage)
 - **Frontend**: React, Tailwind CSS
 - **AI**: OpenAI API for document processing and chat
 - **Infrastructure**: Docker, Docker Compose
